@@ -5,6 +5,12 @@ artifacts:
   agentic-access/architect-of-the-capitol-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/architect-of-the-capitol-accessibility-api.opencollection.json:
     method: derived
     evidence: openapi/architect-of-the-capitol-accessibility-api
@@ -35,6 +41,12 @@ artifacts:
   collections/architect-of-the-capitol-visitor-information-api.postman_collection.json:
     method: derived
     evidence: openapi/architect-of-the-capitol-visitor-information-api
+  data-license/architect-of-the-capitol-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  eligibility/architect-of-the-capitol-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   examples/aoc-data-api-accessibility-info-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -69,6 +81,12 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   heartbeat/2026-11-02.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-06.yml:
+    method: unknown
+    evidence: no authorship recorded
+  heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
   json-ld/aoc-data-api-context.jsonld:
@@ -131,7 +149,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -200,6 +218,9 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   openapi/_original/aoc-data-api.yaml:
     method: harvested
     evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
@@ -222,6 +243,9 @@ artifacts:
   plans/architect-of-the-capitol-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
+  privacy/architect-of-the-capitol-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/architect-of-the-capitol-rate-limits.yml:
     method: searched
     evidence: declared in the artifact
@@ -237,6 +261,9 @@ artifacts:
   security/architect-of-the-capitol-domain-security.yml:
     method: unknown
     evidence: no authorship recorded
+  terms/architect-of-the-capitol-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
   vocabulary/aoc-vocabulary.yaml:
     method: unknown
     evidence: no authorship recorded
